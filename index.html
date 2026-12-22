@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marcelo Cañete — Portafolio</title>
-<meta name="description" content="Portafolio de Marcelo Cañete, desarrollador junior en formación. Python, JavaScript, SQL y más.">
+<title>Marcelo Cañete — Portafolio | Soporte TI y Desarrollo</title>
+<meta name="description" content="Portafolio de Marcelo Cañete: estudiante de Análisis de Sistemas, experiencia en soporte TI y desarrollo web con PHP y PostgreSQL. Proyecto destacado: Marsweet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -20,11 +20,11 @@
 
 <header class="site">
   <div class="wrap">
-    <div class="logo">marcelo<span>.</span>cañete</div>
+    <a class="logo" href="#inicio" aria-label="Marcelo Cañete, ir al inicio">marcelo<span>.</span>cañete</a>
     <div class="nav-row">
-      <nav class="site">
+      <nav class="site" aria-label="Navegación principal">
         <a href="#inicio">Inicio</a>
-        <a href="#skills">Skills</a>
+        <a href="#skills">Stack</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#experiencia">Experiencia</a>
         <a href="#contacto">Contacto</a>
@@ -42,12 +42,13 @@
     <aside class="profile-card">
       <div class="avatar">MC</div>
       <h2 class="p-name">Marcelo Cañete</h2>
-      <p class="p-role">Desarrollador Junior en formación</p>
+      <p class="p-role">Soporte TI · Desarrollo PHP y PostgreSQL</p>
       <ul class="facts">
-        <li><span>Formación</span> Análisis de Sistemas — UTIC</li>
+        <li><span>Formación</span> Análisis de Sistemas — UTIC · tercer año</li>
+        <li><span>Trabajo actual</span> Analista de Sistemas — EME</li>
+        <li><span>Experiencia previa</span> Soporte TI — Master Soft (BCP) · 8 meses</li>
+        <li><span>Formación extra</span> Técnico de PC (en curso) · Redes Kolping</li>
         <li><span>Ubicación</span> Asunción, Paraguay</li>
-        <li><span>Disponibilidad</span> Tiempo completo · Presencial</li>
-        <li><span>Modalidad</span> Puedo viajar / reubicarme</li>
       </ul>
       <div class="social">
         <a href="https://github.com/marcelosamaniego" target="_blank" rel="noopener">GitHub</a>
@@ -60,20 +61,21 @@
     <div class="hero-main">
       <div class="kicker">Estudiante de Análisis de Sistemas · UTIC</div>
       <h1>Marcelo Cañete</h1>
-      <p class="lead">Segundo año de la carrera, construyendo las bases para mi primer puesto como programador junior. Aprendo escribiendo código todos los días, no solo leyendo sobre él.</p>
+      <p class="lead">Tercer año de la carrera, con experiencia real en soporte TI y foco en desarrollo con PHP y PostgreSQL. Construyo sistemas para entender cómo funcionan por dentro, no solo para que funcionen.</p>
       <div class="hero-actions">
-        <a class="btn" href="#contacto">Contactame</a>
-        <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="#proyectos">Ver proyectos</a>
+        <a class="btn ghost" href="#contacto">Contactame</a>
       </div>
-      <div class="code-panel" aria-hidden="true">
+      <div class="code-panel" aria-label="Presentación de Marcelo en formato de código">
         <div class="bar"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
         <div class="ln"><span class="kw">class</span> Marcelo:</div>
         <div class="ln">&nbsp;&nbsp;carrera = <span class="str">"Análisis de Sistemas"</span></div>
-        <div class="ln">&nbsp;&nbsp;etapa = <span class="str">"segundo año"</span></div>
-        <div class="ln">&nbsp;&nbsp;stack = [<span class="str">"python"</span>, <span class="str">"javascript"</span>, <span class="str">"php"</span>,</div>
-        <div class="ln">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"html"</span>, <span class="str">"css"</span>, <span class="str">"sql"</span>]</div>
-        <div class="ln">&nbsp;&nbsp;versionado = [<span class="str">"git"</span>, <span class="str">"github"</span>]</div>
-        <div class="ln">&nbsp;&nbsp;buscando = <span class="kw">True</span> <span class="cm"># primera oportunidad</span></div>
+        <div class="ln">&nbsp;&nbsp;etapa = <span class="str">"tercer año"</span></div>
+        <div class="ln">&nbsp;&nbsp;stack = [<span class="str">"php"</span>, <span class="str">"postgresql"</span>, <span class="str">"javascript"</span>,</div>
+        <div class="ln">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"html"</span>, <span class="str">"css"</span>]</div>
+        <div class="ln">&nbsp;&nbsp;proyecto = <span class="str">"Marsweet"</span></div>
+        <div class="ln">&nbsp;&nbsp;actualmente = <span class="str">"soporte TI"</span></div>
+        <div class="ln">&nbsp;&nbsp;buscando = <span class="kw">True</span> <span class="cm"># nuevos desafíos</span></div>
         <div class="ln">&nbsp;</div>
         <div class="ln">&gt;&gt;&gt; marcelo.disponibilidad()<span class="cursor"></span></div>
       </div>
@@ -83,15 +85,41 @@
 
 <section id="skills">
   <div class="wrap">
-    <h2 class="section-title">Habilidades</h2>
-    <p class="section-sub">Mi stack actual y nivel de confianza en cada herramienta.</p>
-    <div id="skill-bars" class="bars">
-      <div class="bar-item" data-level="85"><div class="bar-head"><span>HTML y CSS</span><span class="pct">85%</span></div><div class="track"><div class="fill"></div></div></div>
-      <div class="bar-item" data-level="75"><div class="bar-head"><span>Python</span><span class="pct">75%</span></div><div class="track"><div class="fill"></div></div></div>
-      <div class="bar-item" data-level="70"><div class="bar-head"><span>JavaScript</span><span class="pct">70%</span></div><div class="track"><div class="fill"></div></div></div>
-      <div class="bar-item" data-level="65"><div class="bar-head"><span>SQL · PostgreSQL</span><span class="pct">65%</span></div><div class="track"><div class="fill"></div></div></div>
-      <div class="bar-item" data-level="55"><div class="bar-head"><span>PHP</span><span class="pct">55%</span></div><div class="track"><div class="fill"></div></div></div>
-      <div class="bar-item" data-level="75"><div class="bar-head"><span>Git y GitHub</span><span class="pct">75%</span></div><div class="track"><div class="fill"></div></div></div>
+    <h2 class="section-title">Stack</h2>
+    <p class="section-sub">Las tecnologías que uso hoy y las áreas en las que sigo profundizando.</p>
+    <div class="stack-card">
+      <div class="stack-row">
+        <div class="label">Lenguajes</div>
+        <div class="items"><strong>PHP</strong>, <strong>JavaScript</strong>, <strong>HTML</strong>, <strong>CSS</strong>; Python básico.</div>
+      </div>
+      <div class="stack-row">
+        <div class="label">Bases de datos</div>
+        <div class="items"><strong>PostgreSQL</strong>: modelado relacional, vistas y funciones PL/pgSQL. SQL en práctica.</div>
+      </div>
+      <div class="stack-row">
+        <div class="label">Desarrollo web</div>
+        <div class="items">PHP procedimental, formularios y vistas; JavaScript del lado del navegador; AdminLTE, Bootstrap y Apache.</div>
+      </div>
+      <div class="stack-row">
+        <div class="label">Herramientas</div>
+        <div class="items"><strong>Git</strong>, <strong>GitHub</strong>, pgAdmin, XAMPP, NetBeans y Visual Studio Code.</div>
+      </div>
+      <div class="stack-row">
+        <div class="label">Soporte TI</div>
+        <div class="items">Atención y registro de requerimientos, resolución de incidencias, ingreso al sistema y marcación de horario, restablecimiento de contraseñas, instalación y mantenimiento de hardware y software, mantenimiento de equipos y servidor y coordinación de proveedores.</div>
+      </div>
+      <div class="stack-row">
+        <div class="label">Redes</div>
+        <div class="items">Fundamentos de redes · certificado Kolping.</div>
+      </div>
+      <div class="stack-row">
+        <div class="label">Ofimática y datos</div>
+        <div class="items">Excel intermedio y avanzado, Word y PowerPoint; análisis de datos y elaboración de reportes.</div>
+      </div>
+      <div class="stack-row">
+        <div class="label">Idiomas</div>
+        <div class="items">Español nativo. Inglés: formación hasta el módulo 11 (Anglo), comunicación oral en práctica.</div>
+      </div>
     </div>
   </div>
 </section>
@@ -99,7 +127,77 @@
 <section id="proyectos">
   <div class="wrap">
     <h2 class="section-title">Proyectos</h2>
-    <p class="section-sub">Trabajo práctico con GitHub: código, base de datos y despliegue real.</p>
+    <p class="section-sub">Lo que estoy construyendo y lo que ya puedo mostrar.</p>
+
+    <article class="featured-project">
+      <div class="fp-head">
+        <div>
+          <span class="fp-badge">Proyecto de facultad · UTIC</span>
+          <h3>Marsweet</h3>
+          <p class="fp-tagline">Sistema de gestión para una confitería</p>
+        </div>
+        <ul class="fp-tech" aria-label="Tecnologías de Marsweet">
+          <li>PHP</li><li>PostgreSQL</li><li>AdminLTE</li><li>Bootstrap</li><li>Apache</li>
+        </ul>
+      </div>
+
+      <div class="fp-body">
+        <p class="fp-desc">Desarrollé de forma individual este proyecto de facultad. Marsweet integra la administración de una confitería con un circuito de compras trazable: cada documento nace del anterior y conserva la relación entre lo solicitado, lo aprobado, lo cotizado, lo pedido y lo recibido.</p>
+
+        <div class="fp-flow" aria-label="Circuito de compras en Marsweet">
+          <div class="fp-step">
+            <span class="step-num">01</span>
+            <strong>Pedido</strong>
+            <small>Solicitud y cantidades aprobadas</small>
+          </div>
+          <div class="fp-step">
+            <span class="step-num">02</span>
+            <strong>Presupuesto</strong>
+            <small>Cotización del proveedor</small>
+          </div>
+          <div class="fp-step">
+            <span class="step-num">03</span>
+            <strong>Orden de compra</strong>
+            <small>Condiciones de pago y PDF</small>
+          </div>
+          <div class="fp-step">
+            <span class="step-num">04</span>
+            <strong>Factura del proveedor</strong>
+            <small>Recepción, impuestos y totales</small>
+          </div>
+        </div>
+
+        <div class="fp-grid">
+          <div class="fp-card">
+            <span class="fp-mark">01</span>
+            <h4>Reglas de negocio</h4>
+            <p>Estados que avanzan en orden, control de cantidades aprobadas y recibidas y condiciones de pago. Los totales contemplan operaciones exentas e IVA del 5 % y del 10 %.</p>
+          </div>
+          <div class="fp-card">
+            <span class="fp-mark">02</span>
+            <h4>Datos relacionados</h4>
+            <p>Modelo relacional con tablas maestras y de documentos, claves compuestas, restricciones de integridad, vistas y funciones PL/pgSQL.</p>
+          </div>
+          <div class="fp-card">
+            <span class="fp-mark">03</span>
+            <h4>Consultas y transacciones</h4>
+            <p>Consultas parametrizadas y transacciones para guardar operaciones y actualizar los documentos relacionados sin perder consistencia.</p>
+          </div>
+          <div class="fp-card">
+            <span class="fp-mark">04</span>
+            <h4>Más que compras</h4>
+            <p>Administración de productos, proveedores, personas, usuarios y roles; menú y permisos según el perfil, y exportación de órdenes de compra a PDF.</p>
+          </div>
+        </div>
+
+        <div class="fp-note">
+          <p><strong>Qué muestra:</strong> capacidad para modelar un proceso real, relacionar documentos, aplicar reglas de negocio y cuidar la integridad de los datos.</p>
+          <span class="fp-status">Proyecto académico · versión local</span>
+        </div>
+        <p class="fp-foot">Esta ficha describe el circuito de compras y la administración de la versión revisada del sistema.</p>
+      </div>
+    </article>
+
     <div class="project-grid">
       <article class="project-card">
         <div class="card-top">
@@ -110,7 +208,7 @@
             <span class="chip">PostgreSQL</span>
           </div>
         </div>
-        <p>App web CRUD completa para gestionar stock de productos: alta, edición, eliminación y listado, con base de datos relacional.</p>
+        <p>Aplicación web de práctica para gestionar inventario: alta, edición y eliminación de productos sobre una base de datos relacional. La desarrollé con ayuda de IA.</p>
         <div class="card-links">
           <a href="https://github.com/marcelosamaniego/inventario-crud" target="_blank" rel="noopener">Ver código</a>
         </div>
@@ -124,7 +222,7 @@
             <span class="chip">JavaScript</span>
           </div>
         </div>
-        <p>Este sitio: diseño responsive, modo oscuro, animaciones y despliegue automático en GitHub Pages.</p>
+        <p>Este sitio: diseño adaptable a celulares y computadoras, tema claro y oscuro, animaciones y publicación automática en GitHub Pages.</p>
         <div class="card-links">
           <a href="https://marcelosamaniego.github.io/" target="_blank" rel="noopener">Ver sitio</a>
           <a href="https://github.com/marcelosamaniego/marcelosamaniego.github.io" target="_blank" rel="noopener">Código</a>
@@ -137,41 +235,48 @@
 <section id="experiencia">
   <div class="wrap">
     <h2 class="section-title">Experiencia</h2>
-    <p class="section-sub">Recorrido laboral: desde gestión y supervisión hasta datos y soporte de TI.</p>
+    <p class="section-sub">Soporte TI, infraestructura y gestión: un recorrido con contacto directo con usuarios, datos y procesos.</p>
     <div class="timeline">
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-body">
-          <div class="tl-head"><span class="tl-role">Soporte de TI</span><span class="tl-date">BCP · Actualidad</span></div>
-          <p>Soporte técnico a usuarios, resolución de incidencias, instalación y configuración de hardware y software, y atención de requerimientos con mesa de ayuda.</p>
+          <div class="tl-head"><span class="tl-role">Analista de Sistemas</span><span class="tl-date">EME Equipo Médico de Emergencia · Actualidad (3 meses)</span></div>
+          <p>Soporte a usuarios para el ingreso al sistema y la marcación de horario; restablecimiento de contraseñas. Mantenimiento y limpieza de máquinas y del servidor. Coordinación de los mantenimientos realizados por proveedores y compra de insumos para el equipo de informática.</p>
         </div>
       </div>
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-body">
-          <div class="tl-head"><span class="tl-role">Analista Comercial y de Compras</span><span class="tl-date">Ahorrazo · Fane · 3 años</span></div>
-          <p>Control de stock, planificación de reposición, análisis de datos en Excel, reportes gerenciales y carga de información en sistemas ERP.</p>
+          <div class="tl-head"><span class="tl-role">Soporte de TI / Mesa de ayuda</span><span class="tl-date">Master Soft, en el Banco Central del Paraguay (BCP) · 8 meses (2026)</span></div>
+          <p>Soporte técnico a usuarios: atención y resolución de incidencias en equipos, sistemas operativos y aplicaciones. Instalación, configuración y mantenimiento de hardware y software. Colaboración con la mesa de ayuda en la atención y el registro de requerimientos.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <div class="tl-head"><span class="tl-role">Analista Comercial y de Compras</span><span class="tl-date">Ahorrazo (2 años) y Fane (1 año)</span></div>
+          <p>Control de stock y planificación de reposición de mercadería. Análisis de datos en Excel para compras, ventas e indicadores comerciales; reportes gerenciales y carga de información en ERP (altas de productos, órdenes de compra y facturas). Coordinación con tiendas y almacén para la gestión del inventario.</p>
         </div>
       </div>
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-body">
           <div class="tl-head"><span class="tl-role">Jefe de Sala</span><span class="tl-date">Ahorrazo · 7 años</span></div>
-          <p>Liderazgo de equipos de piso, control de inventario, atención y venta al cliente, gestión de precios y exhibición de mercadería.</p>
+          <p>Supervisión y capacitación del equipo: asignación de tareas y seguimiento; control de stock e inventarios, reposición, gestión de precios, exhibición y señalética. Atención y venta directa al cliente; elaboración de informes de ventas y novedades del área.</p>
         </div>
       </div>
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-body">
-          <div class="tl-head"><span class="tl-role">Supervisor de Sucursal (Super I)</span><span class="tl-date">Indega · 2 años</span></div>
-          <p>Supervisión de la operación diaria, control de stock y caja, atención de reclamos y reportes a gerencia.</p>
+          <div class="tl-head"><span class="tl-role">Supervisor de Sucursal (Super I)</span><span class="tl-date">Cadena Indega · 2 años</span></div>
+          <p>Supervisión del equipo y de la operación diaria de la sucursal. Control de stock, arqueos de caja y reporte de novedades e indicadores a gerencia.</p>
         </div>
       </div>
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-body">
           <div class="tl-head"><span class="tl-role">Vendedor</span><span class="tl-date">Gaia SRL · 1 año</span></div>
-          <p>Atención y asesoramiento al cliente en punto de venta, reposición de productos y control de stock.</p>
+          <p>Atención y asesoramiento al cliente en el punto de venta; reposición, organización de productos y control básico de stock.</p>
         </div>
       </div>
     </div>
@@ -181,7 +286,7 @@
 <footer class="site" id="contacto">
   <div class="wrap">
     <h2 class="section-title">Hablemos</h2>
-    <p class="section-sub">Disponible para entrevistas y mi primera oportunidad como programador junior, presencial en Asunción o reubicación.</p>
+    <p class="section-sub">Abierto a oportunidades de soporte TI y desarrollo junior, y a compartir aprendizajes.</p>
     <div class="contact-list">
       <a class="contact-item" href="mailto:Marcelo.samaniego77@gmail.com" id="email-item">
         <span class="k">Email</span> Marcelo.samaniego77@gmail.com
@@ -190,7 +295,7 @@
         <span class="k">Teléfono</span> (0984) 315-658
       </a>
       <a class="contact-item" href="https://www.linkedin.com/in/marcelo-samaniego-52a01840a" target="_blank" rel="noopener">
-        <span class="k">LinkedIn</span> /in/marcelo-samaniego
+        <span class="k">LinkedIn</span> /in/marcelo-samaniego-52a01840a
       </a>
       <a class="contact-item" href="https://github.com/marcelosamaniego" target="_blank" rel="noopener">
         <span class="k">GitHub</span> /marcelosamaniego
