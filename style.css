@@ -693,6 +693,61 @@ nav.site a:hover, .social a:hover, .card-links a { color: var(--accent-text); }
 
 .fp-foot { margin: 12px 0 0; font-size: 12.5px; color: var(--muted); }
 
+/* Galería de capturas reales de Marsweet (copia de demostración) */
+.fp-gallery-head {
+  margin: 34px 0 18px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.fp-gallery-head h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.fp-gallery-head p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 76ch;
+}
+
+.fp-gallery {
+  display: grid;
+  gap: 22px;
+}
+
+.fp-shot {
+  margin: 0;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.fp-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--line);
+}
+
+.fp-shot figcaption {
+  padding: 15px 18px 17px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.fp-shot figcaption strong {
+  color: var(--ink);
+  font-weight: 600;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
 @media (max-width: 900px) {
   .fp-flow { grid-template-columns: 1fr 1fr; }
   .fp-head { align-items: flex-start; }

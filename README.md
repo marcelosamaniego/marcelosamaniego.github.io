@@ -8,7 +8,7 @@ Link: https://marcelosamaniego.github.io/
 
 - **Inicio** — presentación, formación, trabajo actual y tecnologías principales
 - **Stack** — lenguajes, bases de datos, herramientas, soporte TI, redes e idiomas
-- **Proyectos** — Marsweet como proyecto destacado (circuito de compras y administración con PHP y PostgreSQL), más el CRUD de inventario y este portafolio
+- **Proyectos** — Marsweet como proyecto destacado (circuito de compras y administración con PHP y PostgreSQL), con cinco capturas comentadas de la versión local tomadas sobre una copia de demostración con datos ficticios; más el CRUD de inventario y este portafolio
 - **Experiencia** — soporte TI en EME y Master Soft (BCP), y recorrido comercial y de gestión
 - **Contacto** — email, teléfono, LinkedIn y GitHub
 
